@@ -20,5 +20,5 @@ I work across real-time computer graphics, mobile/web development, and software 
 - **Backend, QA & Infra:** Python, Java, Pytest / BDD, Terraform, Git
 
 **Contact**
-- LinkedIn: [[ссылка](https://www.linkedin.com/in/sultan-kissamedinov-a17132339/)]
+- [[LinkedIn](https://www.linkedin.com/in/sultan-kissamedinov-a17132339/)]
 - Email: [sultan.kissamedinov@gmail.com]
